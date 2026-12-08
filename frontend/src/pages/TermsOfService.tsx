@@ -3,8 +3,7 @@ const sections = [
   {
     title: "1. Acceptance of Terms",
     content: [
-      "These Terms of Service (" +
-        '"Terms") govern your access to and use of Google Ads AI Agent ("the Service"). By accessing or using the Service, you agree to these Terms.",
+      'These Terms of Service ("Terms") govern your access to and use of Google Ads AI Agent ("the Service"). By accessing or using the Service, you agree to these Terms.',
       "If you do not agree to these Terms, you must not access or use the Service.",
       "You represent that you have the legal authority to accept these Terms on your own behalf or on behalf of the business or organization you represent."
     ]
