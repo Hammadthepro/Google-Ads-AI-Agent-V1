@@ -1,3 +1,5 @@
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfService from "./pages/TermsOfService";
 import { NewClient, EditClient } from "./pages/ClientForm";
 import { Agent } from "./pages/Agent";
 import { AuditReportPage } from "./pages/AuditReportPage";
@@ -41,6 +43,8 @@ export default function App() {
     <AuthProvider>
       <Routes>
         <Route path="/login" element={<Login />} />
+        <Route path="/privacy" element={<PrivacyPolicy />} />
+        <Route path="/terms" element={<TermsOfService />} />
         <Route element={<Protected><Layout /></Protected>}>
           <Route index element={<Agent />} />
           <Route path="agent" element={<AgentRedirect />} />
